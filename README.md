@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # py-bom-decompressor
 
 ***
@@ -115,3 +116,6 @@ git push -u origin master
 - [ ] [Глоссарий](https://docs.gitflic.ru/common/gloss)
 - [ ] [Права доступа ролей](https://docs.gitflic.ru/common/manage_roles)
 - [ ] [Вебхуки](https://docs.gitflic.ru/common/webhook)
+=======
+# BomDecompressor
+>>>>>>> b6fb1f4 (Initial commit)
